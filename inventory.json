@@ -1,6 +1,6 @@
 {
   "dealership": "Langley Hyundai",
-  "generated_at": "2026-12-10T03:44:32",
+  "generated_at": "2026-12-10T03:53:10",
   "vehicle_count": 110,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -753,17 +753,6 @@
     },
     {
       "name": "New 2026 Hyundai Elantra Luxuryin Surrey",
-      "vin": "KMHLN4DG4TU206721",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/df6ad4812fed.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 32798.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Elantra Luxuryin Surrey",
       "vin": "KMHLN4DG0TU275440",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/513aca3798d8.html",
       "year": 2026,
@@ -785,9 +774,42 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Hyundai Elantra Preferred Techin Surrey",
+      "vin": "KMHLM4DG1TU317004",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/4597ebad80e4.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "new",
+      "price": 30649.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Hyundai Elantra Preferredin Surrey",
+      "vin": "KMHLM4DG1TU320274",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/3294dbcca369.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "new",
+      "price": 28449.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Hyundai Elantra N Line Ultimatein Surrey",
       "vin": "KMHLR4DF2TU307171",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/62bbe427b576.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "new",
+      "price": 35749.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Hyundai Elantra N Line Ultimatein Surrey",
+      "vin": "KMHLR4DFXTU317818",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/7ae705b0b113.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra",
@@ -840,17 +862,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Venue Ultimate Blackin Surrey",
-      "vin": "KMHRC8A36TU449441",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/8e8b8baed681.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 30049.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Hyundai Venue Preferredin Surrey",
       "vin": "KMHRC8A33TU483420",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/e4dea5a87649.html",
@@ -865,17 +876,6 @@
       "name": "New 2026 Hyundai Venue Preferredin Surrey",
       "vin": "KMHRC8A34TU484348",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/020281a813ce.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 27549.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Venue Preferredin Surrey",
-      "vin": "KMHRC8A35TU497402",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/new/83f2fb698717.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Venue",
