@@ -1,7 +1,7 @@
 {
   "dealership": "Langley Hyundai",
-  "generated_at": "2026-11-18T15:18:46",
-  "vehicle_count": 104,
+  "generated_at": "2026-12-10T03:44:32",
+  "vehicle_count": 110,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -18,15 +18,23 @@
       "condition": "used"
     },
     {
-      "name": "Hyundai Santa Fe 2014 for salein Surrey",
-      "vin": "5XYZUDLB6EG197550",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/4bf02805fbbe.html",
+      "name": "Hyundai Santa Fe XL 2014 for salein Surrey",
+      "vin": "KM8SNDHF5EU045795",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/416026c3a9a0.html",
       "condition": "used"
     },
     {
-      "name": "Chevrolet Equinox 2016 for salein Surrey",
-      "vin": "2GNFLFEK0G6352292",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/baba65768035.html",
+      "name": "Subaru Forester 2014 for salein Surrey",
+      "vin": "JF2SJCPC6EH491580",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/1c8e9e42e352.html",
+      "condition": "used",
+      "price": 13998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2015 for salein Surrey",
+      "vin": "KM8JTCAF2FU060262",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/f7561eab6703.html",
       "condition": "used"
     },
     {
@@ -40,7 +48,39 @@
       "vin": "KM8J3CA49HU445769",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/17b32ad1bc06.html",
       "condition": "used",
-      "price": 13998.0,
+      "price": 12998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2017 for salein Surrey",
+      "vin": "JF2SJEUC5HH454329",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/6335f40df1a1.html",
+      "condition": "used",
+      "price": 16998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Durango 2018 for salein Surrey",
+      "vin": "1C4SDJGJ1JC340971",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/c67a5b3044b3.html",
+      "condition": "used",
+      "price": 39988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2018 for salein Surrey",
+      "vin": "1FTFW1E58JKE62461",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/fdf07ea4d2d1.html",
+      "condition": "used",
+      "price": 27998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sportage 2018 for salein Surrey",
+      "vin": "KNDPRCA67J7478823",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/1950517cf4ea.html",
+      "condition": "used",
+      "price": 14998.0,
       "price_currency": "CAD"
     },
     {
@@ -60,27 +100,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Soul 2019 for salein Surrey",
+      "vin": "KNDJN2A21K7635966",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/f9fb89bbfd3b.html",
+      "condition": "used"
+    },
+    {
       "name": "Hyundai Venue 2020 for salein Surrey",
       "vin": "KMHRC8A39LU050037",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/9a0870b4206d.html",
       "condition": "used",
       "price": 11998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Nissan Qashqai 2020 for salein Surrey",
-      "vin": "JN1BJ1CW6LW381353",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/b5efd13bd8dc.html",
-      "condition": "used",
-      "price": 16998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Audi A6 2021 for salein Surrey",
-      "vin": "WAU92AF23MN032785",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/d6ed2b5fd472.html",
-      "condition": "used",
-      "price": 44998.0,
       "price_currency": "CAD"
     },
     {
@@ -108,10 +138,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra 2022 for salein Surrey",
-      "vin": "KMHLN4AJ2NU015768",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/9ba0b6931a2d.html",
+      "name": "Chevrolet Silverado 2022 for salein Surrey",
+      "vin": "1GCRYEED5NZ211593",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/d01bf82c22d2.html",
       "condition": "used"
+    },
+    {
+      "name": "Hyundai Elantra Hybrid 2022 for salein Surrey",
+      "vin": "KMHLN4AJ2NU015768",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/cace77ea7a7d.html",
+      "condition": "used",
+      "price": 19988.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Hyundai Tucson Plug-In Hybrid 2022 for salein Surrey",
@@ -130,19 +168,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Sportage 2022 for salein Surrey",
+      "vin": "KNDPNCAC6N7003400",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/843f5d41a640.html",
+      "condition": "used",
+      "price": 19998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mitsubishi Outlander 2022 for salein Surrey",
       "vin": "JA4J4TA89NZ609146",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/600cb24f3bd0.html",
       "condition": "used",
       "price": 17998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "RAM 1500 2022 for salein Surrey",
-      "vin": "1C6SRFFT6NN117196",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/0d7448924389.html",
-      "condition": "used",
-      "price": 36998.0,
       "price_currency": "CAD"
     },
     {
@@ -154,19 +192,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Atlas 2022 for salein Surrey",
-      "vin": "1V2BR2CA2NC502060",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/4d50f95ad4af.html",
-      "condition": "used",
-      "price": 24998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Hyundai Elantra 2023 for salein Surrey",
       "vin": "KMHLM4AG6PU578428",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/a74a708b6c95.html",
       "condition": "used",
-      "price": 21998.0,
+      "price": 20998.0,
       "price_currency": "CAD"
     },
     {
@@ -192,6 +222,14 @@
       "condition": "used"
     },
     {
+      "name": "Chevrolet Equinox 2024 for salein Surrey",
+      "vin": "3GNAXUEG6RS174052",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/8ac962d25eb3.html",
+      "condition": "used",
+      "price": 25998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Edge 2024 for salein Surrey",
       "vin": "2FMPK4K91RBB02216",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/2ef03ab970fb.html",
@@ -200,18 +238,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "GMC Sierra 1500 2024 for salein Surrey",
-      "vin": "1GTUUAED0RZ259443",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/74a0668edb07.html",
-      "condition": "used",
-      "price": 48998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Hyundai Kona 2024 for salein Surrey",
       "vin": "KM8HECA32RU026180",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/394c2db17227.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 30998.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Hyundai Tucson 2024 for salein Surrey",
@@ -219,14 +251,6 @@
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/5ed4eedebea1.html",
       "condition": "used",
       "price": 25998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Hyundai Venue 2024 for salein Surrey",
-      "vin": "KMHRC8A37RU294407",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/acc67afaaf10.html",
-      "condition": "used",
-      "price": 17998.0,
       "price_currency": "CAD"
     },
     {
@@ -238,11 +262,25 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Equinox 2025 for salein Surrey",
+      "vin": "3GNAXPEG0SL305686",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/ccf56d14d4da.html",
+      "condition": "used"
+    },
+    {
       "name": "Hyundai Elantra N 2025 for salein Surrey",
       "vin": "KMHLR4DF2SU856092",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/cbdfe8123b4f.html",
       "condition": "used",
-      "price": 24998.0,
+      "price": 23998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Kona 2025 for salein Surrey",
+      "vin": "KM8HCCAB4SU206411",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/03e8197972d4.html",
+      "condition": "used",
+      "price": 28998.0,
       "price_currency": "CAD"
     },
     {
@@ -254,9 +292,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Compass 2025 for salein Surrey",
-      "vin": "3C4NJDAN4ST529316",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/91c9d2e218c6.html",
+      "name": "Jeep Grand Cherokee L 2025 for salein Surrey",
+      "vin": "1C4RJHAGXS8745891",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/44f1096b748b.html",
       "condition": "used"
     },
     {
@@ -268,20 +306,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Palisade 2026 for salein Surrey",
+      "vin": "KM8RMES23TU024695",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/b44530b48a34.html",
+      "condition": "used",
+      "price": 53998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Legend 18 Fun Ext 2023 for salein Surrey",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/57d901ea59bc.html",
       "condition": "used",
       "price": 44998.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2006 Mazda3in Surrey",
-      "vin": "JM1BK123861423749",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/288fd2908099.html",
-      "year": 2006,
-      "make": "Mazda3in",
-      "model": "Surrey",
-      "condition": "used"
     },
     {
       "name": "2008 Chevrolet Cobaltin Surrey",
@@ -302,21 +339,32 @@
       "condition": "used"
     },
     {
-      "name": "2014 Hyundai Santa Fe Sin Surrey",
-      "vin": "5XYZUDLB6EG197550",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/6c40be997a35.html",
+      "name": "2014 Hyundai Santa Fe XLin Surrey",
+      "vin": "KM8SNDHF5EU045795",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/52bd98e9544d.html",
       "year": 2014,
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used"
     },
     {
-      "name": "2016 Chevrolet Equinox LTin Surrey",
-      "vin": "2GNFLFEK0G6352292",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/7c71f1a1bae9.html",
-      "year": 2016,
-      "make": "Chevrolet",
-      "model": "Equinox",
+      "name": "2014 Subaru Foresterin Surrey",
+      "vin": "JF2SJCPC6EH491580",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/699ab626816e.html",
+      "year": 2014,
+      "make": "Subaru",
+      "model": "Foresterin Surrey",
+      "condition": "used",
+      "price": 13998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Hyundai Tucsonin Surrey",
+      "vin": "KM8JTCAF2FU060262",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/809ec98b1ea2.html",
+      "year": 2015,
+      "make": "Hyundai",
+      "model": "Tucsonin Surrey",
       "condition": "used"
     },
     {
@@ -336,7 +384,29 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 13998.0,
+      "price": 12998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Subaru Foresterin Surrey",
+      "vin": "JF2SJEUC5HH454329",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/b8b835f9098d.html",
+      "year": 2017,
+      "make": "Subaru",
+      "model": "Foresterin Surrey",
+      "condition": "used",
+      "price": 16998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Kia Sportagein Surrey",
+      "vin": "KNDPRCA67J7478823",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/69474c337b67.html",
+      "year": 2018,
+      "make": "Kia",
+      "model": "Sportagein Surrey",
+      "condition": "used",
+      "price": 14998.0,
       "price_currency": "CAD"
     },
     {
@@ -351,6 +421,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Kia Soulin Surrey",
+      "vin": "KNDJN2A21K7635966",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/ddb18d7c39b4.html",
+      "year": 2019,
+      "make": "Kia",
+      "model": "Soulin Surrey",
+      "condition": "used"
+    },
+    {
       "name": "2020 Hyundai Venue Urbanin Surrey",
       "vin": "KMHRC8A39LU050037",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/2a0bad7a6e45.html",
@@ -362,15 +441,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Nissan Qashqaiin Surrey",
-      "vin": "JN1BJ1CW6LW381353",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/7f8776b46d36.html",
+      "name": "2020 Mercedes-Benz C 300 C300 4 Maticin Surrey",
+      "vin": "55SWF8EB7LU329316",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/8a00bd2bb4c2.html",
       "year": 2020,
-      "make": "Nissan",
-      "model": "Qashqaiin Surrey",
-      "condition": "used",
-      "price": 16998.0,
-      "price_currency": "CAD"
+      "make": "Mercedes-Benz",
+      "model": "C 300 C300 4 Maticin Surrey",
+      "condition": "used"
     },
     {
       "name": "2021 Hyundai Elantra Ultimatein Surrey",
@@ -395,24 +472,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Volkswagen Tiguan R Linein Surrey",
-      "vin": "3VV4B7AXXMM149522",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/066c2099c93e.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 22998.0,
-      "price_currency": "CAD"
+      "name": "2022 Chevrolet Silverado Ltd K1500 Rstin Surrey",
+      "vin": "1GCRYEED5NZ211593",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/bef148248e2b.html",
+      "year": 2022,
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "condition": "used"
     },
     {
-      "name": "2022 Hyundai Elantra Limitedin Surrey",
+      "name": "2022 Hyundai Elantra Hybrid Hev Luxuryin Surrey",
       "vin": "KMHLN4AJ2NU015768",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/3eb0394c35f1.html",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/c8fbddddd613.html",
       "year": 2022,
       "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used"
+      "model": "Elantra Hybrid HEV",
+      "condition": "used",
+      "price": 19988.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2022 Hyundai Tucson Plug-In Hybridin Surrey",
@@ -448,28 +525,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Subaru Ascentin Surrey",
-      "vin": "4S4WMAHDXN3445567",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/3005b57fd86d.html",
-      "year": 2022,
-      "make": "Subaru",
-      "model": "Ascentin Surrey",
-      "condition": "used",
-      "price": 26998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen Atlas Highlinein Surrey",
-      "vin": "1V2BR2CA2NC502060",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/fa317faef462.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 24998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Hyundai Elantra Preferredin Surrey",
       "vin": "KMHLM4AG6PU578428",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/2bf7645ae76c.html",
@@ -477,7 +532,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 21998.0,
+      "price": 20998.0,
       "price_currency": "CAD"
     },
     {
@@ -498,7 +553,9 @@
       "year": 2023,
       "make": "Hyundai",
       "model": "Kona",
-      "condition": "used"
+      "condition": "used",
+      "price": 20998.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2023 Hyundai Tucson Plug-In Hybridin Surrey",
@@ -510,35 +567,6 @@
       "condition": "used",
       "price": 36998.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Rogue SVin Surrey",
-      "vin": "JN8BT3BB4PW204828",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/033d478faf8c.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Ford Edge Titaniumin Surrey",
-      "vin": "2FMPK4K91RBB02216",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/19fed5d93f72.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Edge",
-      "condition": "used",
-      "price": 26998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Hyundai Kona 2.0l Awdin Surrey",
-      "vin": "KM8HBCAB4RU069208",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/29997d617a96.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Kona 2.0l Awdin Surrey",
-      "condition": "used"
     },
     {
       "name": "2024 Hyundai Kona N Line Ultimatein Surrey",
@@ -563,15 +591,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Venue Preferredin Surrey",
-      "vin": "KMHRC8A37RU294407",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/34168950ade4.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 17998.0,
-      "price_currency": "CAD"
+      "name": "2025 Chevrolet Equinox LTin Surrey",
+      "vin": "3GNAXPEG0SL305686",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/ffd4e1656fc4.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "used"
     },
     {
       "name": "2025 Hyundai Elantra N Linein Surrey",
@@ -581,7 +607,18 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 24998.0,
+      "price": 23998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Kona Preferrend Trendin Surrey",
+      "vin": "KM8HCCAB4SU206411",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/8f980f83c97e.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 28998.0,
       "price_currency": "CAD"
     },
     {
@@ -607,13 +644,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Compass Sportin Surrey",
-      "vin": "3C4NJDAN4ST529316",
-      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/2772670daca5.html",
+      "name": "2025 Jeep Grand Cherokee L Laredo/altin Surrey",
+      "vin": "1C4RJHAGXS8745891",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/d769f1f54efc.html",
       "year": 2025,
       "make": "Jeep",
-      "model": "Compass",
+      "model": "Grand Cherokee L",
       "condition": "used"
+    },
+    {
+      "name": "2026 Hyundai Palisade Ultimatein Surrey",
+      "vin": "KM8RMES23TU024695",
+      "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/deff3e9ee217.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "condition": "used",
+      "price": 53998.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New 2026 Hyundai Elantra Preferred Techin Surrey",
