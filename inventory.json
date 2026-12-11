@@ -1,6 +1,6 @@
 {
   "dealership": "Langley Hyundai",
-  "generated_at": "2026-12-10T03:53:10",
+  "generated_at": "2026-12-11T00:47:43",
   "vehicle_count": 110,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -134,7 +134,7 @@
       "vin": "3VV4B7AXXMM149522",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/24db1c08888f.html",
       "condition": "used",
-      "price": 24998.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
@@ -204,7 +204,7 @@
       "vin": "KM8K6CAB8PU986594",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/80abbe7d6cef.html",
       "condition": "used",
-      "price": 23998.0,
+      "price": 20998.0,
       "price_currency": "CAD"
     },
     {
@@ -250,7 +250,7 @@
       "vin": "KM8JCCDE9RU329915",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/5ed4eedebea1.html",
       "condition": "used",
-      "price": 25998.0,
+      "price": 26998.0,
       "price_currency": "CAD"
     },
     {
@@ -288,7 +288,7 @@
       "vin": "KMHRC8A39SU361515",
       "url": "https://willyml1979-dotcom.github.io/langley-hyundai-mirror/used/5f0264be3379.html",
       "condition": "used",
-      "price": 20998.0,
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
@@ -543,7 +543,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "used",
-      "price": 23998.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
@@ -587,7 +587,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 25998.0,
+      "price": 26998.0,
       "price_currency": "CAD"
     },
     {
@@ -629,7 +629,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 20998.0,
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
